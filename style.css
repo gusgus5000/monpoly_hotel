@@ -125,6 +125,11 @@ h2 {
     color: #fff;
 }
 
+.room-card.light-blue h3 {
+    background-color: #ADD8E6;
+    color: #fff;
+}
+
 .room-card p {
     padding: 1rem;
     font-size: 1.1rem;
@@ -203,4 +208,29 @@ footer {
     margin: 0 0.5rem;
     text-decoration: none;
     font-size: 1.5rem;
+}
+
+.booking-form {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.book-now-button {
+    background-color: #006a4e;
+    color: #fff;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.2s, transform 0.2s;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.book-now-button:hover {
+    background-color: #004d38;
+    transform: translateY(-3px);
 }
